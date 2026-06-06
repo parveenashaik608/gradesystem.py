@@ -1,0 +1,19 @@
+print("welcome to python life")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
