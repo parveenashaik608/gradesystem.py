@@ -1,73 +1,27 @@
-# Simple Calculator
-
-def add(a, b):
-    return a + b
-
-def subtract(a, b):
-    return a - b
-
-def multiply(a, b):
-    return a * b
-
-def divide(a, b):
-    if b == 0:
-        return "Cannot divide by zero"
-    return a / b
-
-print("Simple Calculator")
-print("1. Add")
-print("2. Subtract")
-print("3. Multiply")
-print("4. Divide")
-
-choice = input("Enter choice (1/2/3/4): ")
-
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
-
-if choice == '1':
-    print("Result =", add(num1, num2))
-elif choice == '2':
-    print("Result =", subtract(num1, num2))
-elif choice == '3':
-    print("Result =", multiply(num1, num2))
-elif choice == '4':
-    print("Result =", divide(num1, num2))
+while True :
+    number1 = float(input("enter first number:"))
+    number2 = float(input("enter second number:"))
+    print("select operation you want to perform")
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+    print("5. Exit")
+    choice = int(input("enter choice(1/2/3/4/5):"))
+    if choice == 5:
+        print("Exiting the calculator. Goodbye!")
+        break
+    elif choice == 1:
+        result=number1+number2
+        print( "The addition og given two numbers is:",result)
+    elif choice == 2:
+        result=number1-number2
+        print( "The subtraction of given two numbers is:",result)
+    elif choice == 3:
+        result=number1*number2
+        print( "The multiplication of given two numbers is:",result)
+    elif choice == 4:
+        result=number1/number2
+        print("The division of given two numbers is:", result)
 else:
-    print("Invalid input")# Simple Calculator
-
-def add(a, b):
-    return a + b
-
-def subtract(a, b):
-    return a - b
-
-def multiply(a, b):
-    return a * b
-
-def divide(a, b):
-    if b == 0:
-        return "Cannot divide by zero"
-    return a / b
-
-print("Simple Calculator")
-print("1. Add")
-print("2. Subtract")
-print("3. Multiply")
-print("4. Divide")
-
-choice = input("Enter choice (1/2/3/4): ")
-
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
-
-if choice == '1':
-    print("Result =", add(num1, num2))
-elif choice == '2':
-    print("Result =", subtract(num1, num2))
-elif choice == '3':
-    print("Result =", multiply(num1, num2))
-elif choice == '4':
-    print("Result =", divide(num1, num2))
-else:
-    print("Invalid input")
+    print("Invalid choice. Please try again.")
